@@ -387,3 +387,10 @@ Security and privacy concerns should follow [SECURITY.md](SECURITY.md) and shoul
 ## License
 
 No open-source licence has been selected yet. Until a licence is added, copyright remains with the repository owner and the code should not be assumed to grant reuse or redistribution rights.
+
+<!-- beyond-marks-credit:start -->
+---
+### Built by Beyond Marks AI Academy
+
+Developed by **Rakesh Kumar** at [Beyond Marks AI Academy](https://beyondmarks.ai).
+<!-- beyond-marks-credit:end -->
